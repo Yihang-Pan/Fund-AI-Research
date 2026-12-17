@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-17T18:44:12+08:00",
+  "fetched_at": "2026-12-17T22:32:02+08:00",
   "source_mode": "auto",
   "profile": {
     "core_weight": 60,
@@ -1007,6 +1007,16 @@
     },
     {
       "code": "513100",
+      "title": "国泰基金管理有限公司关于纳斯达克100交易型开放式指数证券投资基金二级市场交易价格溢价风险提示及临时停牌公告",
+      "publisher": "东方财富公开基金公告索引",
+      "published_at": "2026-12-18 00:00",
+      "url": "https://fund.eastmoney.com/gonggao/513100,AN202612171832835844.html",
+      "source": "eastmoney_fund_disclosure",
+      "document_type": "其他公告",
+      "evidence_level": "公开披露文件索引，需打开原文核验"
+    },
+    {
+      "code": "513100",
       "title": "国泰基金管理有限公司关于网络升级维护的通知",
       "publisher": "东方财富公开基金公告索引",
       "published_at": "2026-12-17 00:00",
@@ -1111,16 +1121,6 @@
       "publisher": "东方财富公开基金公告索引",
       "published_at": "2026-12-14 00:00",
       "url": "https://fund.eastmoney.com/gonggao/513100,AN202612131832674240.html",
-      "source": "eastmoney_fund_disclosure",
-      "document_type": "其他公告",
-      "evidence_level": "公开披露文件索引，需打开原文核验"
-    },
-    {
-      "code": "513100",
-      "title": "国泰基金管理有限公司关于旗下部分交易型开放式基金新增天风证券股份有限公司为一级交易商的公告",
-      "publisher": "东方财富公开基金公告索引",
-      "published_at": "2026-12-14 00:00",
-      "url": "https://fund.eastmoney.com/gonggao/513100,AN202612131832673312.html",
       "source": "eastmoney_fund_disclosure",
       "document_type": "其他公告",
       "evidence_level": "公开披露文件索引，需打开原文核验"
