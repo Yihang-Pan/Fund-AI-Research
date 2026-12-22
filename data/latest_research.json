@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-22T18:57:47+08:00",
+  "fetched_at": "2026-12-22T23:12:55+08:00",
   "source_mode": "auto",
   "profile": {
     "core_weight": 60,
@@ -46,7 +46,7 @@
       "momentum_60d": -0.171239837398374,
       "win_rate": 0.5098039215686274,
       "current_aum": NaN,
-      "avg_volume": 6879887.033333333,
+      "avg_volume": 6877796.95,
       "as_of": "2026-12-22",
       "quality_score": 1.0,
       "source": "东方财富公开日线（双源校验换源）｜价格口径:拆分调整后收盘价",
@@ -90,7 +90,7 @@
       "momentum_60d": -0.3683218101822754,
       "win_rate": 0.4695562435500516,
       "current_aum": NaN,
-      "avg_volume": 20911578.9,
+      "avg_volume": 20901381.466666665,
       "as_of": "2026-12-22",
       "quality_score": 1.0,
       "source": "东方财富公开日线（双源校验换源）｜价格口径:拆分调整后收盘价",
@@ -115,7 +115,7 @@
       "avg_volume": 1985324.6532550033,
       "as_of": "2026-12-22",
       "quality_score": 1.0,
-      "source": "演示数据（双源校验异常回退）｜演示口径",
+      "source": "演示数据（备用源不可用且主源待核实回退）｜演示口径",
       "price_basis": "demo",
       "corporate_action_status": "none",
       "missing_policy": "none",
@@ -203,7 +203,7 @@
       "avg_volume": 1944587.9571946883,
       "as_of": "2026-12-22",
       "quality_score": 1.0,
-      "source": "演示数据（双源校验异常回退）｜演示口径",
+      "source": "演示数据（备用源不可用且主源待核实回退）｜演示口径",
       "price_basis": "demo",
       "corporate_action_status": "split_adjusted",
       "missing_policy": "none",
@@ -279,23 +279,23 @@
       "code": "159919",
       "name": "沪深300ETF（深市）",
       "category": "宽基指数",
-      "latest_value": 4.209,
-      "total_return": 0.24933214603739962,
-      "annualized_return": 0.028236500752254923,
-      "annualized_volatility": 0.19013447509065065,
-      "max_drawdown": -0.42797998964981887,
-      "calmar_ratio": 0.0659762171950108,
-      "momentum_60d": -0.12494802494802493,
-      "win_rate": 0.49638429752066116,
+      "latest_value": 4.209000110626221,
+      "total_return": 0.3876114800475632,
+      "annualized_return": 0.041827138110520856,
+      "annualized_volatility": 0.19648234434412562,
+      "max_drawdown": -0.42797998550651917,
+      "calmar_ratio": 0.09773152840551168,
+      "momentum_60d": -0.11964024477573598,
+      "win_rate": 0.49456240290005177,
       "current_aum": NaN,
-      "avg_volume": 4584401.183333334,
+      "avg_volume": 454290855.81666666,
       "as_of": "2026-12-22",
-      "quality_score": 0.9992,
-      "source": "东方财富公开日线（双源校验换源）｜价格口径:拆分调整后收盘价",
+      "quality_score": 0.9969,
+      "source": "Yahoo Finance public chart（交叉校验未完成）｜价格口径:拆分调整后收盘价",
       "price_basis": "split_adjusted_close",
       "corporate_action_status": "none",
       "missing_policy": "gap_excluded",
-      "source_check_status": "switched"
+      "source_check_status": "source_unverified"
     },
     {
       "code": "512660",
@@ -489,15 +489,15 @@
     },
     {
       "code": "159919",
-      "rows": 1938,
+      "rows": 1935,
       "start_date": "2018-12-24",
       "end_date": "2026-12-22",
       "duplicate_rows": 0,
-      "missing_dates": 1,
+      "missing_dates": 4,
       "invalid_values": 0,
-      "quality_score": 0.9992,
+      "quality_score": 0.9969,
       "status": "通过",
-      "warnings": "交易日序列缺失 1 天；已按共同交易日核对，停牌需人工确认"
+      "warnings": "交易日序列缺失 4 天；已按共同交易日核对，停牌需人工确认"
     },
     {
       "code": "512660",
@@ -767,6 +767,16 @@
     },
     {
       "code": "159915",
+      "title": "易方达基金管理有限公司、易方达财富管理基金销售(广州)有限公司关于提醒投资者及时提供或更新身份信息资料的公告1",
+      "publisher": "东方财富公开基金公告索引",
+      "published_at": "2026-12-23 00:00",
+      "url": "https://fund.eastmoney.com/gonggao/159915,AN202612221832994466.html",
+      "source": "eastmoney_fund_disclosure",
+      "document_type": "其他公告",
+      "evidence_level": "公开披露文件索引，需打开原文核验"
+    },
+    {
+      "code": "159915",
       "title": "易方达基金管理有限公司关于网上交易平台系统维护的通知",
       "publisher": "东方财富公开基金公告索引",
       "published_at": "2026-12-11 00:00",
@@ -871,16 +881,6 @@
       "publisher": "东方财富公开基金公告索引",
       "published_at": "2026-11-06 00:00",
       "url": "https://fund.eastmoney.com/gonggao/159915,AN202611071831519159.html",
-      "source": "eastmoney_fund_disclosure",
-      "document_type": "其他公告",
-      "evidence_level": "公开披露文件索引，需打开原文核验"
-    },
-    {
-      "code": "159915",
-      "title": "易方达基金管理有限公司关于公司旗下部分基金估值调整情况的公告",
-      "publisher": "东方财富公开基金公告索引",
-      "published_at": "2026-11-06 00:00",
-      "url": "https://fund.eastmoney.com/gonggao/159915,AN202611051831461115.html",
       "source": "eastmoney_fund_disclosure",
       "document_type": "其他公告",
       "evidence_level": "公开披露文件索引，需打开原文核验"
@@ -1007,6 +1007,16 @@
     },
     {
       "code": "513100",
+      "title": "国泰基金管理有限公司关于纳斯达克100交易型开放式指数证券投资基金二级市场交易价格溢价风险提示及临时停牌公告",
+      "publisher": "东方财富公开基金公告索引",
+      "published_at": "2026-12-23 00:00",
+      "url": "https://fund.eastmoney.com/gonggao/513100,AN202612221832994658.html",
+      "source": "eastmoney_fund_disclosure",
+      "document_type": "其他公告",
+      "evidence_level": "公开披露文件索引，需打开原文核验"
+    },
+    {
+      "code": "513100",
       "title": "国泰基金管理有限公司关于纳斯达克100交易型开放式指数证券投资基金二级市场交易价格溢价风险提示公告",
       "publisher": "东方财富公开基金公告索引",
       "published_at": "2026-12-22 00:00",
@@ -1111,16 +1121,6 @@
       "publisher": "东方财富公开基金公告索引",
       "published_at": "2026-12-17 00:00",
       "url": "https://fund.eastmoney.com/gonggao/513100,AN202612161832795788.html",
-      "source": "eastmoney_fund_disclosure",
-      "document_type": "其他公告",
-      "evidence_level": "公开披露文件索引，需打开原文核验"
-    },
-    {
-      "code": "513100",
-      "title": "纳斯达克100交易型开放式指数证券投资基金临时停牌公告",
-      "publisher": "东方财富公开基金公告索引",
-      "published_at": "2026-12-16 00:00",
-      "url": "https://fund.eastmoney.com/gonggao/513100,AN202612161832775527.html",
       "source": "eastmoney_fund_disclosure",
       "document_type": "其他公告",
       "evidence_level": "公开披露文件索引，需打开原文核验"
@@ -1847,6 +1847,16 @@
     },
     {
       "code": "512010",
+      "title": "易方达基金管理有限公司、易方达财富管理基金销售(广州)有限公司关于提醒投资者及时提供或更新身份信息资料的公告1",
+      "publisher": "东方财富公开基金公告索引",
+      "published_at": "2026-12-23 00:00",
+      "url": "https://fund.eastmoney.com/gonggao/512010,AN202612221832994466.html",
+      "source": "eastmoney_fund_disclosure",
+      "document_type": "其他公告",
+      "evidence_level": "公开披露文件索引，需打开原文核验"
+    },
+    {
+      "code": "512010",
       "title": "易方达基金管理有限公司关于网上交易平台系统维护的通知",
       "publisher": "东方财富公开基金公告索引",
       "published_at": "2026-12-11 00:00",
@@ -1953,16 +1963,6 @@
       "url": "https://fund.eastmoney.com/gonggao/512010,AN202611041831408137.html",
       "source": "eastmoney_fund_disclosure",
       "document_type": "其他公告",
-      "evidence_level": "公开披露文件索引，需打开原文核验"
-    },
-    {
-      "code": "512010",
-      "title": "易方达沪深300医药卫生交易型开放式指数证券投资基金2026年第3季度报告",
-      "publisher": "东方财富公开基金公告索引",
-      "published_at": "2026-10-27 00:00",
-      "url": "https://fund.eastmoney.com/gonggao/512010,AN202610261830944916.html",
-      "source": "eastmoney_fund_disclosure",
-      "document_type": "季报",
       "evidence_level": "公开披露文件索引，需打开原文核验"
     },
     {
@@ -2660,8 +2660,8 @@
       "status": "红灯",
       "facts": [
         "截至 2026-12-22，最新值 4.2090；样本质量 100%。",
-        "历史累计收益 +24.9%，年化历史收益 +2.8%。",
-        "年化波动 19.0%，历史最大回撤 -42.8%。"
+        "历史累计收益 +38.8%，年化历史收益 +4.2%。",
+        "年化波动 19.6%，历史最大回撤 -42.8%。"
       ],
       "positive_evidence": [
         "行情字段完整度较高，暂未发现影响计算的质量问题。",
@@ -2678,7 +2678,7 @@
       ],
       "conclusion": "不碰：风险信号与数据/回撤约束叠加，先完成核查。",
       "source": "规则化基线",
-      "goal_fit": "五年十倍目标对应约 58.5% 年化收益；该标的历史样本年化收益为 +2.8%，仅作压力测试比较，不能外推未来。"
+      "goal_fit": "五年十倍目标对应约 58.5% 年化收益；该标的历史样本年化收益为 +4.2%，仅作压力测试比较，不能外推未来。"
     },
     {
       "code": "512660",
