@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-24T19:08:03+08:00",
+  "fetched_at": "2026-12-24T22:59:56+08:00",
   "source_mode": "auto",
   "profile": {
     "core_weight": 60,
@@ -527,6 +527,16 @@
   "events": [
     {
       "code": "510300",
+      "title": "华泰柏瑞基金关于网上直销平台业务系统维护的通知",
+      "publisher": "东方财富公开基金公告索引",
+      "published_at": "2026-12-24 00:00",
+      "url": "https://fund.eastmoney.com/gonggao/510300,AN202612241833101741.html",
+      "source": "eastmoney_fund_disclosure",
+      "document_type": "其他公告",
+      "evidence_level": "公开披露文件索引，需打开原文核验"
+    },
+    {
+      "code": "510300",
       "title": "华泰柏瑞基金产品风险等级-20261224",
       "publisher": "东方财富公开基金公告索引",
       "published_at": "2026-12-24 00:00",
@@ -631,16 +641,6 @@
       "publisher": "东方财富公开基金公告索引",
       "published_at": "2026-11-18 00:00",
       "url": "https://fund.eastmoney.com/gonggao/510300,AN202611181831798489.html",
-      "source": "eastmoney_fund_disclosure",
-      "document_type": "其他公告",
-      "evidence_level": "公开披露文件索引，需打开原文核验"
-    },
-    {
-      "code": "510300",
-      "title": "华泰柏瑞基金管理有限公司关于提醒投资者防范不法分子假冒公司名义从事非法活动的公告",
-      "publisher": "东方财富公开基金公告索引",
-      "published_at": "2026-11-18 00:00",
-      "url": "https://fund.eastmoney.com/gonggao/510300,AN202611181831798488.html",
       "source": "eastmoney_fund_disclosure",
       "document_type": "其他公告",
       "evidence_level": "公开披露文件索引，需打开原文核验"
@@ -1007,6 +1007,16 @@
     },
     {
       "code": "513100",
+      "title": "国泰基金管理有限公司关于纳斯达克100交易型开放式指数证券投资基金二级市场交易价格溢价风险提示及临时停牌公告",
+      "publisher": "东方财富公开基金公告索引",
+      "published_at": "2026-12-25 00:00",
+      "url": "https://fund.eastmoney.com/gonggao/513100,AN202612241833099147.html",
+      "source": "eastmoney_fund_disclosure",
+      "document_type": "其他公告",
+      "evidence_level": "公开披露文件索引，需打开原文核验"
+    },
+    {
+      "code": "513100",
       "title": "纳斯达克100交易型开放式指数证券投资基金临时停牌公告",
       "publisher": "东方财富公开基金公告索引",
       "published_at": "2026-12-24 00:00",
@@ -1111,16 +1121,6 @@
       "publisher": "东方财富公开基金公告索引",
       "published_at": "2026-12-18 00:00",
       "url": "https://fund.eastmoney.com/gonggao/513100,AN202612181832859896.html",
-      "source": "eastmoney_fund_disclosure",
-      "document_type": "其他公告",
-      "evidence_level": "公开披露文件索引，需打开原文核验"
-    },
-    {
-      "code": "513100",
-      "title": "国泰基金管理有限公司关于纳斯达克100交易型开放式指数证券投资基金二级市场交易价格溢价风险提示及临时停牌公告",
-      "publisher": "东方财富公开基金公告索引",
-      "published_at": "2026-12-18 00:00",
-      "url": "https://fund.eastmoney.com/gonggao/513100,AN202612171832835844.html",
       "source": "eastmoney_fund_disclosure",
       "document_type": "其他公告",
       "evidence_level": "公开披露文件索引，需打开原文核验"
@@ -2207,6 +2207,16 @@
     },
     {
       "code": "515790",
+      "title": "华泰柏瑞基金关于网上直销平台业务系统维护的通知",
+      "publisher": "东方财富公开基金公告索引",
+      "published_at": "2026-12-24 00:00",
+      "url": "https://fund.eastmoney.com/gonggao/515790,AN202612241833101741.html",
+      "source": "eastmoney_fund_disclosure",
+      "document_type": "其他公告",
+      "evidence_level": "公开披露文件索引，需打开原文核验"
+    },
+    {
+      "code": "515790",
       "title": "华泰柏瑞基金产品风险等级-20261224",
       "publisher": "东方财富公开基金公告索引",
       "published_at": "2026-12-24 00:00",
@@ -2313,16 +2323,6 @@
       "url": "https://fund.eastmoney.com/gonggao/515790,AN202611181831798488.html",
       "source": "eastmoney_fund_disclosure",
       "document_type": "其他公告",
-      "evidence_level": "公开披露文件索引，需打开原文核验"
-    },
-    {
-      "code": "515790",
-      "title": "华泰柏瑞中证光伏产业交易型开放式指数证券投资基金更新的招募说明书2026年第1号",
-      "publisher": "东方财富公开基金公告索引",
-      "published_at": "2026-11-18 00:00",
-      "url": "https://fund.eastmoney.com/gonggao/515790,AN202611171831792701.html",
-      "source": "eastmoney_fund_disclosure",
-      "document_type": "招募说明书/基金合同",
       "evidence_level": "公开披露文件索引，需打开原文核验"
     }
   ],
