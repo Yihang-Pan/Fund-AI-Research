@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-25T19:17:35+08:00",
+  "fetched_at": "2026-12-25T22:59:58+08:00",
   "source_mode": "auto",
   "profile": {
     "core_weight": 60,
@@ -27,33 +27,33 @@
       "avg_volume": 1723380744.6333334,
       "as_of": "2026-12-25",
       "quality_score": 0.9969,
-      "source": "Yahoo Finance public chart｜价格口径:拆分调整后收盘价",
+      "source": "Yahoo Finance public chart（交叉校验未完成）｜价格口径:拆分调整后收盘价",
       "price_basis": "split_adjusted_close",
       "corporate_action_status": "none",
       "missing_policy": "gap_excluded",
-      "source_check_status": "verified"
+      "source_check_status": "source_unverified"
     },
     {
       "code": "510500",
       "name": "中证500ETF",
       "category": "宽基指数",
-      "latest_value": 6.365,
-      "total_return": 0.4319460067491563,
-      "annualized_return": 0.04593375785186282,
-      "annualized_volatility": 0.2326977093183239,
-      "max_drawdown": -0.47314458813934523,
-      "calmar_ratio": 0.09708186250739685,
-      "momentum_60d": -0.16797385620915029,
-      "win_rate": 0.5103199174406605,
+      "latest_value": 6.364999771118164,
+      "total_return": 0.6401383806689742,
+      "annualized_return": 0.06384524982271977,
+      "annualized_volatility": 0.23683058241400823,
+      "max_drawdown": -0.3965452862065345,
+      "calmar_ratio": 0.16100367863020557,
+      "momentum_60d": -0.18585317196743945,
+      "win_rate": 0.5106162610046608,
       "current_aum": NaN,
-      "avg_volume": 6870722.916666667,
+      "avg_volume": 672189121.4,
       "as_of": "2026-12-25",
-      "quality_score": 1.0,
-      "source": "东方财富公开日线（双源校验换源）｜价格口径:拆分调整后收盘价",
+      "quality_score": 0.9969,
+      "source": "Yahoo Finance public chart（交叉校验未完成）｜价格口径:拆分调整后收盘价",
       "price_basis": "split_adjusted_close",
       "corporate_action_status": "none",
-      "missing_policy": "none",
-      "source_check_status": "switched"
+      "missing_policy": "gap_excluded",
+      "source_check_status": "source_unverified"
     },
     {
       "code": "159915",
@@ -71,33 +71,33 @@
       "avg_volume": 4516140394.166667,
       "as_of": "2026-12-25",
       "quality_score": 0.9969,
-      "source": "Yahoo Finance public chart｜价格口径:拆分调整后收盘价",
+      "source": "Yahoo Finance public chart（交叉校验未完成）｜价格口径:拆分调整后收盘价",
       "price_basis": "split_adjusted_close",
       "corporate_action_status": "none",
       "missing_policy": "gap_excluded",
-      "source_check_status": "verified"
+      "source_check_status": "source_unverified"
     },
     {
       "code": "159949",
       "name": "创业板50ETF",
       "category": "成长指数",
-      "latest_value": 0.956,
-      "total_return": 1.1926605504587156,
-      "annualized_return": 0.1031907662802134,
-      "annualized_volatility": 0.3372023271008729,
-      "max_drawdown": -0.5899053627760252,
-      "calmar_ratio": 0.17492766262474677,
-      "momentum_60d": -0.37881741390513324,
-      "win_rate": 0.47007223942208465,
+      "latest_value": 0.9559999704360962,
+      "total_return": 1.192660535408304,
+      "annualized_return": 0.10319076533302818,
+      "annualized_volatility": 0.33569152679691144,
+      "max_drawdown": -0.5899053876881551,
+      "calmar_ratio": 0.1749276536317693,
+      "momentum_60d": -0.3949367440065834,
+      "win_rate": 0.4707405489383739,
       "current_aum": NaN,
-      "avg_volume": 21319142.5,
+      "avg_volume": 2099105711.85,
       "as_of": "2026-12-25",
-      "quality_score": 1.0,
-      "source": "东方财富公开日线（双源校验换源）｜价格口径:拆分调整后收盘价",
+      "quality_score": 0.9969,
+      "source": "Yahoo Finance public chart（交叉校验未完成）｜价格口径:拆分调整后收盘价",
       "price_basis": "split_adjusted_close",
       "corporate_action_status": "none",
-      "missing_policy": "none",
-      "source_check_status": "switched"
+      "missing_policy": "gap_excluded",
+      "source_check_status": "source_unverified"
     },
     {
       "code": "513100",
@@ -357,15 +357,15 @@
     },
     {
       "code": "510500",
-      "rows": 1939,
+      "rows": 1935,
       "start_date": "2018-12-27",
       "end_date": "2026-12-25",
       "duplicate_rows": 0,
-      "missing_dates": 0,
+      "missing_dates": 4,
       "invalid_values": 0,
-      "quality_score": 1.0,
+      "quality_score": 0.9969,
       "status": "通过",
-      "warnings": "无"
+      "warnings": "交易日序列缺失 4 天；已按共同交易日核对，停牌需人工确认"
     },
     {
       "code": "159915",
@@ -381,15 +381,15 @@
     },
     {
       "code": "159949",
-      "rows": 1939,
+      "rows": 1935,
       "start_date": "2018-12-27",
       "end_date": "2026-12-25",
       "duplicate_rows": 0,
-      "missing_dates": 0,
+      "missing_dates": 4,
       "invalid_values": 0,
-      "quality_score": 1.0,
+      "quality_score": 0.9969,
       "status": "通过",
-      "warnings": "无"
+      "warnings": "交易日序列缺失 4 天；已按共同交易日核对，停牌需人工确认"
     },
     {
       "code": "513100",
@@ -1007,122 +1007,122 @@
     },
     {
       "code": "513100",
-      "title": "纳斯达克100交易型开放式指数证券投资基金2026年第3季度报告",
+      "title": "国泰基金管理有限公司关于纳斯达克100交易型开放式指数证券投资基金二级市场交易价格溢价风险提示公告",
       "publisher": "东方财富公开基金公告索引",
-      "published_at": "2026-10-27 00:00",
-      "url": "https://fund.eastmoney.com/gonggao/513100,AN202610261830936718.html",
+      "published_at": "2026-12-25 00:00",
+      "url": "https://fund.eastmoney.com/gonggao/513100,AN202612251833135813.html",
       "source": "eastmoney_fund_disclosure",
-      "document_type": "季报",
+      "document_type": "其他公告",
       "evidence_level": "公开披露文件索引，需打开原文核验"
     },
     {
       "code": "513100",
-      "title": "纳斯达克100交易型开放式指数证券投资基金2026年中期报告",
+      "title": "国泰基金管理有限公司关于纳斯达克100交易型开放式指数证券投资基金二级市场交易价格溢价风险提示及临时停牌公告",
       "publisher": "东方财富公开基金公告索引",
-      "published_at": "2026-08-31 00:00",
-      "url": "https://fund.eastmoney.com/gonggao/513100,AN202608301828741577.html",
+      "published_at": "2026-12-25 00:00",
+      "url": "https://fund.eastmoney.com/gonggao/513100,AN202612241833099147.html",
       "source": "eastmoney_fund_disclosure",
-      "document_type": "半年报",
+      "document_type": "其他公告",
       "evidence_level": "公开披露文件索引，需打开原文核验"
     },
     {
       "code": "513100",
-      "title": "纳斯达克100交易型开放式指数证券投资基金2026年第2季度报告",
+      "title": "纳斯达克100交易型开放式指数证券投资基金临时停牌公告",
       "publisher": "东方财富公开基金公告索引",
-      "published_at": "2026-07-21 00:00",
-      "url": "https://fund.eastmoney.com/gonggao/513100,AN202607201827153371.html",
+      "published_at": "2026-12-24 00:00",
+      "url": "https://fund.eastmoney.com/gonggao/513100,AN202612241833083233.html",
       "source": "eastmoney_fund_disclosure",
-      "document_type": "季报",
+      "document_type": "其他公告",
       "evidence_level": "公开披露文件索引，需打开原文核验"
     },
     {
       "code": "513100",
-      "title": "纳斯达克100交易型开放式指数证券投资基金2026年第1季度报告",
+      "title": "国泰基金管理有限公司关于纳斯达克100交易型开放式指数证券投资基金二级市场交易价格溢价风险提示及临时停牌公告(1)",
       "publisher": "东方财富公开基金公告索引",
-      "published_at": "2026-04-22 00:00",
-      "url": "https://fund.eastmoney.com/gonggao/513100,AN202604211821389535.html",
+      "published_at": "2026-12-24 00:00",
+      "url": "https://fund.eastmoney.com/gonggao/513100,AN202612241833078905.html",
       "source": "eastmoney_fund_disclosure",
-      "document_type": "季报",
+      "document_type": "其他公告",
       "evidence_level": "公开披露文件索引，需打开原文核验"
     },
     {
       "code": "513100",
-      "title": "纳斯达克100交易型开放式指数证券投资基金2025年年度报告",
+      "title": "国泰基金管理有限公司关于纳斯达克100交易型开放式指数证券投资基金二级市场交易价格溢价风险提示及临时停牌公告",
       "publisher": "东方财富公开基金公告索引",
-      "published_at": "2026-03-30 00:00",
-      "url": "https://fund.eastmoney.com/gonggao/513100,AN202603291820839911.html",
+      "published_at": "2026-12-24 00:00",
+      "url": "https://fund.eastmoney.com/gonggao/513100,AN202612231833050341.html",
       "source": "eastmoney_fund_disclosure",
-      "document_type": "年报",
+      "document_type": "其他公告",
       "evidence_level": "公开披露文件索引，需打开原文核验"
     },
     {
       "code": "513100",
-      "title": "纳斯达克100交易型开放式指数证券投资基金2025年第4季度报告",
+      "title": "国泰基金管理有限公司关于纳斯达克100交易型开放式指数证券投资基金二级市场交易价格溢价风险提示公告",
       "publisher": "东方财富公开基金公告索引",
-      "published_at": "2026-01-22 00:00",
-      "url": "https://fund.eastmoney.com/gonggao/513100,AN202601211818215117.html",
+      "published_at": "2026-12-23 00:00",
+      "url": "https://fund.eastmoney.com/gonggao/513100,AN202612231833029541.html",
       "source": "eastmoney_fund_disclosure",
-      "document_type": "季报",
+      "document_type": "其他公告",
       "evidence_level": "公开披露文件索引，需打开原文核验"
     },
     {
       "code": "513100",
-      "title": "纳斯达克100交易型开放式指数证券投资基金2025年第3季度报告",
+      "title": "国泰基金管理有限公司关于纳斯达克100交易型开放式指数证券投资基金二级市场交易价格溢价风险提示及临时停牌公告",
       "publisher": "东方财富公开基金公告索引",
-      "published_at": "2025-10-28 00:00",
-      "url": "https://fund.eastmoney.com/gonggao/513100,AN202510271770085784.html",
+      "published_at": "2026-12-23 00:00",
+      "url": "https://fund.eastmoney.com/gonggao/513100,AN202612221832994658.html",
       "source": "eastmoney_fund_disclosure",
-      "document_type": "季报",
+      "document_type": "其他公告",
       "evidence_level": "公开披露文件索引，需打开原文核验"
     },
     {
       "code": "513100",
-      "title": "纳斯达克100交易型开放式指数证券投资基金2025年中期报告",
+      "title": "国泰基金管理有限公司关于纳斯达克100交易型开放式指数证券投资基金二级市场交易价格溢价风险提示公告",
       "publisher": "东方财富公开基金公告索引",
-      "published_at": "2025-08-30 00:00",
-      "url": "https://fund.eastmoney.com/gonggao/513100,AN202508291736525289.html",
+      "published_at": "2026-12-22 00:00",
+      "url": "https://fund.eastmoney.com/gonggao/513100,AN202612221832980392.html",
       "source": "eastmoney_fund_disclosure",
-      "document_type": "半年报",
+      "document_type": "其他公告",
       "evidence_level": "公开披露文件索引，需打开原文核验"
     },
     {
       "code": "513100",
-      "title": "纳斯达克100交易型开放式指数证券投资基金2025年第2季度报告",
+      "title": "国泰基金管理有限公司关于纳斯达克100交易型开放式指数证券投资基金二级市场交易价格溢价风险提示及临时停牌公告",
       "publisher": "东方财富公开基金公告索引",
-      "published_at": "2025-07-19 00:00",
-      "url": "https://fund.eastmoney.com/gonggao/513100,AN202507181711288998.html",
+      "published_at": "2026-12-22 00:00",
+      "url": "https://fund.eastmoney.com/gonggao/513100,AN202612211832954116.html",
       "source": "eastmoney_fund_disclosure",
-      "document_type": "季报",
+      "document_type": "其他公告",
       "evidence_level": "公开披露文件索引，需打开原文核验"
     },
     {
       "code": "513100",
-      "title": "纳斯达克100交易型开放式指数证券投资基金2025年第1季度报告",
+      "title": "国泰基金管理有限公司关于纳斯达克100交易型开放式指数证券投资基金二级市场交易价格溢价风险提示公告",
       "publisher": "东方财富公开基金公告索引",
-      "published_at": "2025-04-22 00:00",
-      "url": "https://fund.eastmoney.com/gonggao/513100,AN202504211660026672.html",
+      "published_at": "2026-12-21 00:00",
+      "url": "https://fund.eastmoney.com/gonggao/513100,AN202612211832939562.html",
       "source": "eastmoney_fund_disclosure",
-      "document_type": "季报",
+      "document_type": "其他公告",
       "evidence_level": "公开披露文件索引，需打开原文核验"
     },
     {
       "code": "513100",
-      "title": "纳斯达克100交易型开放式指数证券投资基金2024年年度报告",
+      "title": "国泰基金管理有限公司关于纳斯达克100交易型开放式指数证券投资基金二级市场交易价格溢价风险提示及临时停牌公告",
       "publisher": "东方财富公开基金公告索引",
-      "published_at": "2025-03-29 00:00",
-      "url": "https://fund.eastmoney.com/gonggao/513100,AN202503281648728938.html",
+      "published_at": "2026-12-21 00:00",
+      "url": "https://fund.eastmoney.com/gonggao/513100,AN202612201832925287.html",
       "source": "eastmoney_fund_disclosure",
-      "document_type": "年报",
+      "document_type": "其他公告",
       "evidence_level": "公开披露文件索引，需打开原文核验"
     },
     {
       "code": "513100",
-      "title": "纳斯达克100交易型开放式指数证券投资基金2024年第4季度报告",
+      "title": "关于旗下部分基金2026年12月24日至12月25日期间因港股通非交易日及境外主要投资市场节假日暂停申购、赎回、转换、定期定额投资业务的公告",
       "publisher": "东方财富公开基金公告索引",
-      "published_at": "2025-01-22 00:00",
-      "url": "https://fund.eastmoney.com/gonggao/513100,AN202501211642411592.html",
+      "published_at": "2026-12-21 00:00",
+      "url": "https://fund.eastmoney.com/gonggao/513100,AN202612201832924218.html",
       "source": "eastmoney_fund_disclosure",
-      "document_type": "季报",
+      "document_type": "其他公告",
       "evidence_level": "公开披露文件索引，需打开原文核验"
     },
     {
@@ -1727,6 +1727,16 @@
     },
     {
       "code": "515050",
+      "title": "华夏基金管理有限公司关于旗下基金投资关联方承销证券的公告",
+      "publisher": "东方财富公开基金公告索引",
+      "published_at": "2026-12-26 00:00",
+      "url": "https://fund.eastmoney.com/gonggao/515050,AN202612251833147771.html",
+      "source": "eastmoney_fund_disclosure",
+      "document_type": "关联交易",
+      "evidence_level": "公开披露文件索引，需打开原文核验"
+    },
+    {
+      "code": "515050",
       "title": "华夏基金管理有限公司公告(2026/12/17)",
       "publisher": "东方财富公开基金公告索引",
       "published_at": "2026-12-17 00:00",
@@ -1833,16 +1843,6 @@
       "url": "https://fund.eastmoney.com/gonggao/515050,AN202610241830876580.html",
       "source": "eastmoney_fund_disclosure",
       "document_type": "其他公告",
-      "evidence_level": "公开披露文件索引，需打开原文核验"
-    },
-    {
-      "code": "515050",
-      "title": "华夏基金管理有限公司关于旗下部分上交所ETF新增申购赎回代办证券公司的公告",
-      "publisher": "东方财富公开基金公告索引",
-      "published_at": "2026-10-14 00:00",
-      "url": "https://fund.eastmoney.com/gonggao/515050,AN202610131830415115.html",
-      "source": "eastmoney_fund_disclosure",
-      "document_type": "交易与做市",
       "evidence_level": "公开披露文件索引，需打开原文核验"
     },
     {
@@ -1967,6 +1967,56 @@
     },
     {
       "code": "159919",
+      "title": "嘉实沪深300交易型开放式指数证券投资基金更新招募说明书(2026年12月26日更新)",
+      "publisher": "东方财富公开基金公告索引",
+      "published_at": "2026-12-26 00:00",
+      "url": "https://fund.eastmoney.com/gonggao/159919,AN202612251833150903.html",
+      "source": "eastmoney_fund_disclosure",
+      "document_type": "招募说明书/基金合同",
+      "evidence_level": "公开披露文件索引，需打开原文核验"
+    },
+    {
+      "code": "159919",
+      "title": "嘉实沪深300交易型开放式指数证券投资基金基金产品资料概要更新(2026年12月26日)",
+      "publisher": "东方财富公开基金公告索引",
+      "published_at": "2026-12-26 00:00",
+      "url": "https://fund.eastmoney.com/gonggao/159919,AN202612251833150900.html",
+      "source": "eastmoney_fund_disclosure",
+      "document_type": "其他公告",
+      "evidence_level": "公开披露文件索引，需打开原文核验"
+    },
+    {
+      "code": "159919",
+      "title": "嘉实沪深300交易型开放式指数证券投资基金基金合同",
+      "publisher": "东方财富公开基金公告索引",
+      "published_at": "2026-12-26 00:00",
+      "url": "https://fund.eastmoney.com/gonggao/159919,AN202612251833150898.html",
+      "source": "eastmoney_fund_disclosure",
+      "document_type": "招募说明书/基金合同",
+      "evidence_level": "公开披露文件索引，需打开原文核验"
+    },
+    {
+      "code": "159919",
+      "title": "嘉实沪深300交易型开放式指数证券投资基金托管协议",
+      "publisher": "东方财富公开基金公告索引",
+      "published_at": "2026-12-26 00:00",
+      "url": "https://fund.eastmoney.com/gonggao/159919,AN202612251833150890.html",
+      "source": "eastmoney_fund_disclosure",
+      "document_type": "招募说明书/基金合同",
+      "evidence_level": "公开披露文件索引，需打开原文核验"
+    },
+    {
+      "code": "159919",
+      "title": "嘉实基金管理有限公司关于旗下部分基金调整销售费用条款、规范业绩比较基准表述并修订法律文件的公告",
+      "publisher": "东方财富公开基金公告索引",
+      "published_at": "2026-12-26 00:00",
+      "url": "https://fund.eastmoney.com/gonggao/159919,AN202612251833147762.html",
+      "source": "eastmoney_fund_disclosure",
+      "document_type": "其他公告",
+      "evidence_level": "公开披露文件索引，需打开原文核验"
+    },
+    {
+      "code": "159919",
       "title": "嘉实沪深300交易型开放式指数证券投资基金2026年第一次收益分配公告",
       "publisher": "东方财富公开基金公告索引",
       "published_at": "2026-12-12 00:00",
@@ -2033,56 +2083,6 @@
       "url": "https://fund.eastmoney.com/gonggao/159919,AN202609031828943973.html",
       "source": "eastmoney_fund_disclosure",
       "document_type": "其他公告",
-      "evidence_level": "公开披露文件索引，需打开原文核验"
-    },
-    {
-      "code": "159919",
-      "title": "嘉实沪深300交易型开放式指数证券投资基金2026年中期报告",
-      "publisher": "东方财富公开基金公告索引",
-      "published_at": "2026-08-31 00:00",
-      "url": "https://fund.eastmoney.com/gonggao/159919,AN202608301828737312.html",
-      "source": "eastmoney_fund_disclosure",
-      "document_type": "半年报",
-      "evidence_level": "公开披露文件索引，需打开原文核验"
-    },
-    {
-      "code": "159919",
-      "title": "嘉实基金2026年7月30日21:00~23:00暂停部分直销服务的通知",
-      "publisher": "东方财富公开基金公告索引",
-      "published_at": "2026-07-29 00:00",
-      "url": "https://fund.eastmoney.com/gonggao/159919,AN202607291827453122.html",
-      "source": "eastmoney_fund_disclosure",
-      "document_type": "其他公告",
-      "evidence_level": "公开披露文件索引，需打开原文核验"
-    },
-    {
-      "code": "159919",
-      "title": "嘉实基金管理有限公司关于旗下交易型开放式指数基金在科创板股票上市首日的风险提示性公告",
-      "publisher": "东方财富公开基金公告索引",
-      "published_at": "2026-07-27 00:00",
-      "url": "https://fund.eastmoney.com/gonggao/159919,AN202607261827355701.html",
-      "source": "eastmoney_fund_disclosure",
-      "document_type": "其他公告",
-      "evidence_level": "公开披露文件索引，需打开原文核验"
-    },
-    {
-      "code": "159919",
-      "title": "嘉实基金管理有限公司关于终止浦领基金销售有限公司办理本公司旗下基金销售业务的公告",
-      "publisher": "东方财富公开基金公告索引",
-      "published_at": "2026-07-21 00:00",
-      "url": "https://fund.eastmoney.com/gonggao/159919,AN202607211827178747.html",
-      "source": "eastmoney_fund_disclosure",
-      "document_type": "其他公告",
-      "evidence_level": "公开披露文件索引，需打开原文核验"
-    },
-    {
-      "code": "159919",
-      "title": "嘉实沪深300交易型开放式指数证券投资基金2026年第2季度报告",
-      "publisher": "东方财富公开基金公告索引",
-      "published_at": "2026-07-21 00:00",
-      "url": "https://fund.eastmoney.com/gonggao/159919,AN202607201827154441.html",
-      "source": "eastmoney_fund_disclosure",
-      "document_type": "季报",
       "evidence_level": "公开披露文件索引，需打开原文核验"
     },
     {
@@ -2383,15 +2383,15 @@
       "status": "红灯",
       "facts": [
         "截至 2026-12-25，最新值 6.3650；样本质量 100%。",
-        "历史累计收益 +43.2%，年化历史收益 +4.6%。",
-        "年化波动 23.3%，历史最大回撤 -47.3%。"
+        "历史累计收益 +64.0%，年化历史收益 +6.4%。",
+        "年化波动 23.7%，历史最大回撤 -39.7%。"
       ],
       "positive_evidence": [
         "行情字段完整度较高，暂未发现影响计算的质量问题。",
         "历史样本的年化收益为正，但不代表未来收益。"
       ],
       "risk_signals": [
-        "历史最大回撤达到 -47.3%，应与用户回撤阈值核对。"
+        "历史最大回撤达到 -39.7%，应与用户回撤阈值核对。"
       ],
       "verification_questions": [
         "核对基金合同、招募说明书、最新定期报告和跟踪误差口径。",
@@ -2401,7 +2401,7 @@
       ],
       "conclusion": "不碰：风险信号与数据/回撤约束叠加，先完成核查。",
       "source": "规则化基线",
-      "goal_fit": "五年十倍目标对应约 58.5% 年化收益；该标的历史样本年化收益为 +4.6%，仅作压力测试比较，不能外推未来。"
+      "goal_fit": "五年十倍目标对应约 58.5% 年化收益；该标的历史样本年化收益为 +6.4%，仅作压力测试比较，不能外推未来。"
     },
     {
       "code": "159915",
@@ -2435,7 +2435,7 @@
       "facts": [
         "截至 2026-12-25，最新值 0.9560；样本质量 100%。",
         "历史累计收益 +119.3%，年化历史收益 +10.3%。",
-        "年化波动 33.7%，历史最大回撤 -59.0%。"
+        "年化波动 33.6%，历史最大回撤 -59.0%。"
       ],
       "positive_evidence": [
         "行情字段完整度较高，暂未发现影响计算的质量问题。",
@@ -2443,7 +2443,7 @@
       ],
       "risk_signals": [
         "历史最大回撤达到 -59.0%，应与用户回撤阈值核对。",
-        "年化波动达到 33.7%，战术仓需控制仓位和交易频率。"
+        "年化波动达到 33.6%，战术仓需控制仓位和交易频率。"
       ],
       "verification_questions": [
         "核对基金合同、招募说明书、最新定期报告和跟踪误差口径。",
