@@ -1,6 +1,6 @@
 # AI 基金智能投研后台快照
 
-抓取时间：2027-01-01T20:05:03+08:00
+抓取时间：2027-01-01T23:58:01+08:00
 数据模式：auto（价格使用真实行情回退链，事件优先使用交易所公告）
 
 ## 个性化参数
@@ -16,16 +16,16 @@
 | 159915 | 创业板ETF | 92.70% | 8.55% | 31.43% | -56.58% | Yahoo Finance public chart（交叉校验未完成）｜价格口径:拆分调整后收盘价 |
 | 159949 | 创业板50ETF | 128.47% | 10.89% | 33.57% | -58.99% | Yahoo Finance public chart（交叉校验未完成）｜价格口径:拆分调整后收盘价 |
 | 513100 | 纳指ETF | 37.40% | 4.05% | 22.97% | -57.95% | 演示数据（备用源不可用且主源待核实回退）｜演示口径 |
-| 512100 | 中证1000ETF | 71.05% | 6.95% | 25.59% | -45.82% | Yahoo Finance public chart（交叉校验未完成）｜价格口径:拆分调整后收盘价 |
-| 588000 | 科创50ETF | -8.84% | -1.15% | 19.59% | -37.95% | 演示数据（备用源不可用且主源待核实回退）｜演示口径 |
-| 512880 | 证券ETF | 32.51% | 3.59% | 29.23% | -45.00% | Yahoo Finance public chart（交叉校验未完成）｜价格口径:拆分调整后收盘价 |
-| 512480 | 半导体ETF | 38.50% | 4.16% | 19.54% | -36.66% | 演示数据（备用源不可用且主源待核实回退）｜演示口径 |
+| 512100 | 中证1000ETF | 90.87% | 8.42% | 19.72% | -34.19% | 演示数据（双源校验异常回退）｜演示口径 |
+| 588000 | 科创50ETF | -10.51% | -1.80% | 33.62% | -59.64% | 东方财富公开日线（双源校验换源）｜价格口径:拆分调整后收盘价 |
+| 512880 | 证券ETF | 32.51% | 3.59% | 29.23% | -45.00% | Yahoo Finance public chart｜价格口径:拆分调整后收盘价 |
+| 512480 | 半导体ETF | 38.50% | 4.16% | 19.54% | -36.66% | 演示数据（双源校验异常回退）｜演示口径 |
 | 516160 | 新能源ETF | -24.67% | -3.48% | 20.37% | -49.08% | 演示数据（备用源不可用且主源待核实回退）｜演示口径 |
 | 515050 | 5GETF | 69.76% | 6.84% | 19.25% | -51.94% | 演示数据（备用源不可用且主源待核实回退）｜演示口径 |
 | 512010 | 医药ETF | 26.15% | 2.95% | 26.17% | -65.51% | Yahoo Finance public chart（交叉校验未完成）｜价格口径:拆分调整后收盘价 |
 | 159919 | 沪深300ETF（深市） | 41.37% | 4.43% | 19.64% | -42.80% | Yahoo Finance public chart（交叉校验未完成）｜价格口径:拆分调整后收盘价 |
 | 512660 | 军工ETF | 38.50% | 4.16% | 19.54% | -36.66% | 演示数据（备用源不可用且主源待核实回退）｜演示口径 |
-| 515790 | 光伏ETF | 74.20% | 7.19% | 19.96% | -44.05% | 演示数据（备用源不可用且主源待核实回退）｜演示口径 |
+| 515790 | 光伏ETF | -40.83% | -8.33% | 34.65% | -68.49% | 东方财富公开日线（双源校验换源）｜价格口径:拆分调整后收盘价 |
 
 ## 研究卡片
 
@@ -59,17 +59,17 @@
 
 风险信号：历史最大回撤达到 -58.0%，应与用户回撤阈值核对。
 
-### 512100 · 红灯
+### 512100 · 黄灯
 
-不碰：风险信号与数据/回撤约束叠加，先完成核查。
+等待验证：存在回撤、波动或数据口径风险，暂不因故事买入。
 
-风险信号：历史最大回撤达到 -45.8%，应与用户回撤阈值核对。；年化波动达到 25.6%，战术仓需控制仓位和交易频率。
+风险信号：历史最大回撤达到 -34.2%，应与用户回撤阈值核对。
 
 ### 588000 · 红灯
 
 不碰：风险信号与数据/回撤约束叠加，先完成核查。
 
-风险信号：历史最大回撤达到 -38.0%，应与用户回撤阈值核对。
+风险信号：历史最大回撤达到 -59.6%，应与用户回撤阈值核对。；年化波动达到 33.6%，战术仓需控制仓位和交易频率。
 
 ### 512880 · 红灯
 
@@ -117,22 +117,22 @@
 
 不碰：风险信号与数据/回撤约束叠加，先完成核查。
 
-风险信号：历史最大回撤达到 -44.0%，应与用户回撤阈值核对。
+风险信号：历史最大回撤达到 -68.5%，应与用户回撤阈值核对。；年化波动达到 34.7%，战术仓需控制仓位和交易频率。
 
 ## 事件线索（优先官方披露）
 
-- 2026-10-27 00:00 · 510300 · [华泰柏瑞沪深300交易型开放式指数证券投资基金2026年第3季度报告](https://fund.eastmoney.com/gonggao/510300,AN202610261830938404.html) · 东方财富公开基金公告索引
-- 2026-08-29 00:00 · 510300 · [华泰柏瑞沪深300交易型开放式指数证券投资基金2026年中期报告](https://fund.eastmoney.com/gonggao/510300,AN202608291828684524.html) · 东方财富公开基金公告索引
-- 2026-07-21 00:00 · 510300 · [华泰柏瑞沪深300交易型开放式指数证券投资基金2026年第2季度报告](https://fund.eastmoney.com/gonggao/510300,AN202607201827154145.html) · 东方财富公开基金公告索引
-- 2026-04-22 00:00 · 510300 · [华泰柏瑞沪深300交易型开放式指数证券投资基金2026年第1季度报告](https://fund.eastmoney.com/gonggao/510300,AN202604211821390044.html) · 东方财富公开基金公告索引
-- 2026-03-31 00:00 · 510300 · [华泰柏瑞沪深300交易型开放式指数证券投资基金2025年年度报告](https://fund.eastmoney.com/gonggao/510300,AN202603301820868083.html) · 东方财富公开基金公告索引
-- 2026-01-22 00:00 · 510300 · [华泰柏瑞沪深300交易型开放式指数证券投资基金2025年第4季度报告](https://fund.eastmoney.com/gonggao/510300,AN202601211818214780.html) · 东方财富公开基金公告索引
-- 2025-10-28 00:00 · 510300 · [华泰柏瑞沪深300交易型开放式指数证券投资基金2025年第3季度报告](https://fund.eastmoney.com/gonggao/510300,AN202510271770088484.html) · 东方财富公开基金公告索引
-- 2025-08-30 00:00 · 510300 · [华泰柏瑞沪深300交易型开放式指数证券投资基金2025年中期报告](https://fund.eastmoney.com/gonggao/510300,AN202508291736534675.html) · 东方财富公开基金公告索引
-- 2025-07-21 00:00 · 510300 · [华泰柏瑞沪深300交易型开放式指数证券投资基金2025年第2季度报告](https://fund.eastmoney.com/gonggao/510300,AN202507201712470921.html) · 东方财富公开基金公告索引
-- 2025-04-22 00:00 · 510300 · [华泰柏瑞沪深300交易型开放式指数证券投资基金2025年第1季度报告](https://fund.eastmoney.com/gonggao/510300,AN202504211660027419.html) · 东方财富公开基金公告索引
-- 2025-03-31 00:00 · 510300 · [华泰柏瑞沪深300交易型开放式指数证券投资基金2024年年度报告](https://fund.eastmoney.com/gonggao/510300,AN202503301649179219.html) · 东方财富公开基金公告索引
-- 2025-01-22 00:00 · 510300 · [华泰柏瑞沪深300交易型开放式指数证券投资基金2024年第4季度报告](https://fund.eastmoney.com/gonggao/510300,AN202501211642411993.html) · 东方财富公开基金公告索引
+- 2027-01-01 00:00 · 510300 · [华泰柏瑞沪深300交易型开放式指数证券投资基金更新的招募说明书2027年第1号(基金合同变更)](https://fund.eastmoney.com/gonggao/510300,AN202612311833528161.html) · 东方财富公开基金公告索引
+- 2026-12-31 00:00 · 510300 · [华泰柏瑞基金管理有限公司关于变更办公地址的公告](https://fund.eastmoney.com/gonggao/510300,AN202612311833462277.html) · 东方财富公开基金公告索引
+- 2026-12-31 00:00 · 510300 · [华泰柏瑞沪深300交易型开放式指数证券投资基金基金产品资料概要更新](https://fund.eastmoney.com/gonggao/510300,AN202612301833398941.html) · 东方财富公开基金公告索引
+- 2026-12-30 00:00 · 510300 · [华泰柏瑞基金管理有限公司关于元旦节放假的温馨提示](https://fund.eastmoney.com/gonggao/510300,AN202612301833383237.html) · 东方财富公开基金公告索引
+- 2026-12-29 00:00 · 510300 · [华泰柏瑞基金产品风险等级-20261229](https://fund.eastmoney.com/gonggao/510300,AN202612291833322856.html) · 东方财富公开基金公告索引
+- 2026-12-26 00:00 · 510300 · [华泰柏瑞沪深300交易型开放式指数证券投资基金基金合同](https://fund.eastmoney.com/gonggao/510300,AN202612251833149152.html) · 东方财富公开基金公告索引
+- 2026-12-24 00:00 · 510300 · [华泰柏瑞基金关于网上直销平台业务系统维护的通知](https://fund.eastmoney.com/gonggao/510300,AN202612241833101741.html) · 东方财富公开基金公告索引
+- 2026-12-24 00:00 · 510300 · [华泰柏瑞基金产品风险等级-20261224](https://fund.eastmoney.com/gonggao/510300,AN202612241833077835.html) · 东方财富公开基金公告索引
+- 2026-12-10 00:00 · 510300 · [华泰柏瑞基金产品风险等级-20261210](https://fund.eastmoney.com/gonggao/510300,AN202612101832536698.html) · 东方财富公开基金公告索引
+- 2026-12-08 00:00 · 510300 · [华泰柏瑞基金管理有限公司关于提醒投资者防范不法分子假冒公司名义从事非法活动的公告](https://fund.eastmoney.com/gonggao/510300,AN202612081832478627.html) · 东方财富公开基金公告索引
+- 2026-12-07 00:00 · 510300 · [华泰柏瑞基金产品风险等级-20261207](https://fund.eastmoney.com/gonggao/510300,AN202612071832449525.html) · 东方财富公开基金公告索引
+- 2026-12-04 00:00 · 510300 · [华泰柏瑞基金管理有限公司关于停牌股票估值调整情况的公告](https://fund.eastmoney.com/gonggao/510300,AN202612041832362805.html) · 东方财富公开基金公告索引
 - 2026-12-29 00:00 · 510500 · [中证500交易型开放式指数证券投资基金基金合同](https://fund.eastmoney.com/gonggao/510500,AN202612281833237082.html) · 东方财富公开基金公告索引
 - 2026-12-29 00:00 · 510500 · [中证500交易型开放式指数证券投资基金基金产品资料概要(2026年12月更新)](https://fund.eastmoney.com/gonggao/510500,AN202612281833237081.html) · 东方财富公开基金公告索引
 - 2026-12-29 00:00 · 510500 · [中证500交易型开放式指数证券投资基金招募说明书(2026年12月更新)](https://fund.eastmoney.com/gonggao/510500,AN202612281833237080.html) · 东方财富公开基金公告索引
@@ -145,18 +145,18 @@
 - 2026-10-27 00:00 · 510500 · [中证500交易型开放式指数证券投资基金2026年第3季度报告](https://fund.eastmoney.com/gonggao/510500,AN202610261830945505.html) · 东方财富公开基金公告索引
 - 2026-10-24 00:00 · 510500 · [南方基金管理股份有限公司关于旗下基金投资关联方承销可转换公司债券的关联交易公告](https://fund.eastmoney.com/gonggao/510500,AN202610231830848280.html) · 东方财富公开基金公告索引
 - 2026-10-12 00:00 · 510500 · [南方基金管理股份有限公司关于设立西安分公司的公告](https://fund.eastmoney.com/gonggao/510500,AN202610121830367405.html) · 东方财富公开基金公告索引
-- 2026-10-27 00:00 · 159915 · [易方达创业板交易型开放式指数证券投资基金2026年第3季度报告](https://fund.eastmoney.com/gonggao/159915,AN202610261830942943.html) · 东方财富公开基金公告索引
-- 2026-08-31 00:00 · 159915 · [易方达创业板交易型开放式指数证券投资基金2026年中期报告](https://fund.eastmoney.com/gonggao/159915,AN202608301828738228.html) · 东方财富公开基金公告索引
-- 2026-07-21 00:00 · 159915 · [易方达创业板交易型开放式指数证券投资基金2026年第2季度报告](https://fund.eastmoney.com/gonggao/159915,AN202607201827150815.html) · 东方财富公开基金公告索引
-- 2026-04-22 00:00 · 159915 · [易方达创业板交易型开放式指数证券投资基金2026年第1季度报告](https://fund.eastmoney.com/gonggao/159915,AN202604211821386443.html) · 东方财富公开基金公告索引
-- 2026-03-31 00:00 · 159915 · [易方达创业板交易型开放式指数证券投资基金2025年年度报告](https://fund.eastmoney.com/gonggao/159915,AN202603301820871603.html) · 东方财富公开基金公告索引
-- 2026-01-22 00:00 · 159915 · [易方达创业板交易型开放式指数证券投资基金2025年第4季度报告](https://fund.eastmoney.com/gonggao/159915,AN202601211818212368.html) · 东方财富公开基金公告索引
-- 2025-10-28 00:00 · 159915 · [易方达创业板交易型开放式指数证券投资基金2025年第3季度报告](https://fund.eastmoney.com/gonggao/159915,AN202510271770078029.html) · 东方财富公开基金公告索引
-- 2025-08-30 00:00 · 159915 · [易方达创业板交易型开放式指数证券投资基金2025年中期报告](https://fund.eastmoney.com/gonggao/159915,AN202508291736571553.html) · 东方财富公开基金公告索引
-- 2025-07-21 00:00 · 159915 · [易方达创业板交易型开放式指数证券投资基金2025年第2季度报告](https://fund.eastmoney.com/gonggao/159915,AN202507201712424553.html) · 东方财富公开基金公告索引
-- 2025-04-22 00:00 · 159915 · [易方达创业板交易型开放式指数证券投资基金2025年第1季度报告](https://fund.eastmoney.com/gonggao/159915,AN202504211660043293.html) · 东方财富公开基金公告索引
-- 2025-03-31 00:00 · 159915 · [易方达创业板交易型开放式指数证券投资基金2024年年度报告](https://fund.eastmoney.com/gonggao/159915,AN202503301649148550.html) · 东方财富公开基金公告索引
-- 2025-01-21 00:00 · 159915 · [易方达创业板交易型开放式指数证券投资基金2024年第4季度报告](https://fund.eastmoney.com/gonggao/159915,AN202501201642375128.html) · 东方财富公开基金公告索引
+- 2026-12-31 00:00 · 159915 · [易方达创业板交易型开放式指数证券投资基金基金产品资料概要更新](https://fund.eastmoney.com/gonggao/159915,AN202612301833405885.html) · 东方财富公开基金公告索引
+- 2026-12-29 00:00 · 159915 · [易方达基金管理有限公司关于网上交易平台系统维护的通知](https://fund.eastmoney.com/gonggao/159915,AN202612291833304296.html) · 东方财富公开基金公告索引
+- 2026-12-29 00:00 · 159915 · [易方达创业板交易型开放式指数证券投资基金更新的招募说明书](https://fund.eastmoney.com/gonggao/159915,AN202612281833236412.html) · 东方财富公开基金公告索引
+- 2026-12-29 00:00 · 159915 · [易方达基金管理有限公司关于旗下ETF场外份额暂停申购业务的公告](https://fund.eastmoney.com/gonggao/159915,AN202612281833230923.html) · 东方财富公开基金公告索引
+- 2026-12-29 00:00 · 159915 · [易方达基金管理有限公司及易方达财富管理基金销售(广州)有限公司关于零售直销业务迁移的联合公告](https://fund.eastmoney.com/gonggao/159915,AN202612281833228659.html) · 东方财富公开基金公告索引
+- 2026-12-29 00:00 · 159915 · [易方达创业板交易型开放式指数证券投资基金托管协议](https://fund.eastmoney.com/gonggao/159915,AN202612281833226194.html) · 东方财富公开基金公告索引
+- 2026-12-29 00:00 · 159915 · [易方达创业板交易型开放式指数证券投资基金基金合同](https://fund.eastmoney.com/gonggao/159915,AN202612281833226193.html) · 东方财富公开基金公告索引
+- 2026-12-29 00:00 · 159915 · [易方达基金管理有限公司关于旗下部分基金调整费率、增设T类基金份额等事宜并修订基金合同、托管协议的公告](https://fund.eastmoney.com/gonggao/159915,AN202612281833225396.html) · 东方财富公开基金公告索引
+- 2026-12-24 00:00 · 159915 · [易方达基金管理有限公司关于网上交易平台系统维护的通知](https://fund.eastmoney.com/gonggao/159915,AN202612251833137912.html) · 东方财富公开基金公告索引
+- 2026-12-23 00:00 · 159915 · [易方达基金管理有限公司、易方达财富管理基金销售(广州)有限公司关于提醒投资者及时提供或更新身份信息资料的公告1](https://fund.eastmoney.com/gonggao/159915,AN202612221832994466.html) · 东方财富公开基金公告索引
+- 2026-12-11 00:00 · 159915 · [易方达基金管理有限公司关于网上交易平台系统维护的通知](https://fund.eastmoney.com/gonggao/159915,AN202612111832620116.html) · 东方财富公开基金公告索引
+- 2026-12-10 00:00 · 159915 · [易方达创业板交易型开放式指数证券投资基金更新的招募说明书](https://fund.eastmoney.com/gonggao/159915,AN202612091832533406.html) · 东方财富公开基金公告索引
 - 2026-12-31 00:00 · 159949 · [华安创业板50交易型开放式指数证券投资基金更新的招募说明书(2026年第2号)](https://fund.eastmoney.com/gonggao/159949,AN202612301833399622.html) · 东方财富公开基金公告索引
 - 2026-12-31 00:00 · 159949 · [华安创业板50交易型开放式指数证券投资基金基金产品资料概要更新](https://fund.eastmoney.com/gonggao/159949,AN202612301833399621.html) · 东方财富公开基金公告索引
 - 2026-12-30 00:00 · 159949 · [华安创业板50交易型开放式指数证券投资基金基金合同(更新)](https://fund.eastmoney.com/gonggao/159949,AN202612291833323443.html) · 东方财富公开基金公告索引
@@ -181,18 +181,42 @@
 - 2026-12-30 00:00 · 513100 · [国泰基金管理有限公司关于纳斯达克100交易型开放式指数证券投资基金二级市场交易价格溢价风险提示及临时停牌公告](https://fund.eastmoney.com/gonggao/513100,AN202612291833318982.html) · 东方财富公开基金公告索引
 - 2026-12-29 00:00 · 513100 · [国泰基金管理有限公司关于纳斯达克100交易型开放式指数证券投资基金二级市场交易价格溢价风险提示公告](https://fund.eastmoney.com/gonggao/513100,AN202612291833298516.html) · 东方财富公开基金公告索引
 - 2026-12-29 00:00 · 513100 · [国泰基金管理有限公司关于纳斯达克100交易型开放式指数证券投资基金二级市场交易价格溢价风险提示及临时停牌公告](https://fund.eastmoney.com/gonggao/513100,AN202612281833228538.html) · 东方财富公开基金公告索引
-- 2026-10-27 00:00 · 512880 · [国泰中证全指证券公司交易型开放式指数证券投资基金2026年第3季度报告](https://fund.eastmoney.com/gonggao/512880,AN202610261830936648.html) · 东方财富公开基金公告索引
-- 2026-08-31 00:00 · 512880 · [国泰中证全指证券公司交易型开放式指数证券投资基金2026年中期报告](https://fund.eastmoney.com/gonggao/512880,AN202608301828741542.html) · 东方财富公开基金公告索引
-- 2026-07-21 00:00 · 512880 · [国泰中证全指证券公司交易型开放式指数证券投资基金2026年第2季度报告](https://fund.eastmoney.com/gonggao/512880,AN202607201827153504.html) · 东方财富公开基金公告索引
-- 2026-04-22 00:00 · 512880 · [国泰中证全指证券公司交易型开放式指数证券投资基金2026年第1季度报告](https://fund.eastmoney.com/gonggao/512880,AN202604211821389734.html) · 东方财富公开基金公告索引
-- 2026-03-30 00:00 · 512880 · [国泰中证全指证券公司交易型开放式指数证券投资基金2025年年度报告](https://fund.eastmoney.com/gonggao/512880,AN202603291820839923.html) · 东方财富公开基金公告索引
-- 2026-01-22 00:00 · 512880 · [国泰中证全指证券公司交易型开放式指数证券投资基金2025年第4季度报告](https://fund.eastmoney.com/gonggao/512880,AN202601211818214932.html) · 东方财富公开基金公告索引
-- 2025-10-28 00:00 · 512880 · [国泰中证全指证券公司交易型开放式指数证券投资基金2025年第3季度报告](https://fund.eastmoney.com/gonggao/512880,AN202510271770085353.html) · 东方财富公开基金公告索引
-- 2025-08-30 00:00 · 512880 · [国泰中证全指证券公司交易型开放式指数证券投资基金2025年中期报告](https://fund.eastmoney.com/gonggao/512880,AN202508291736525815.html) · 东方财富公开基金公告索引
-- 2025-07-19 00:00 · 512880 · [国泰中证全指证券公司交易型开放式指数证券投资基金2025年第2季度报告](https://fund.eastmoney.com/gonggao/512880,AN202507181711289049.html) · 东方财富公开基金公告索引
-- 2025-04-22 00:00 · 512880 · [国泰中证全指证券公司交易型开放式指数证券投资基金2025年第1季度报告](https://fund.eastmoney.com/gonggao/512880,AN202504211660025506.html) · 东方财富公开基金公告索引
-- 2025-03-29 00:00 · 512880 · [国泰中证全指证券公司交易型开放式指数证券投资基金2024年年度报告](https://fund.eastmoney.com/gonggao/512880,AN202503281648729261.html) · 东方财富公开基金公告索引
-- 2025-01-22 00:00 · 512880 · [国泰中证全指证券公司交易型开放式指数证券投资基金2024年第4季度报告](https://fund.eastmoney.com/gonggao/512880,AN202501211642411598.html) · 东方财富公开基金公告索引
+- 2026-12-29 00:00 · 512100 · [南方中证1000交易型开放式指数证券投资基金招募说明书(2026年12月更新)](https://fund.eastmoney.com/gonggao/512100,AN202612281833237143.html) · 东方财富公开基金公告索引
+- 2026-12-29 00:00 · 512100 · [南方中证1000交易型开放式指数证券投资基金基金产品资料概要(2026年12月更新)](https://fund.eastmoney.com/gonggao/512100,AN202612281833237142.html) · 东方财富公开基金公告索引
+- 2026-12-29 00:00 · 512100 · [南方中证1000交易型开放式指数证券投资基金基金合同](https://fund.eastmoney.com/gonggao/512100,AN202612281833237141.html) · 东方财富公开基金公告索引
+- 2026-12-29 00:00 · 512100 · [南方基金管理股份有限公司关于旗下部分基金调整销售费用、规范业绩比较基准表述并修订基金合同等法律文件的公告](https://fund.eastmoney.com/gonggao/512100,AN202612281833233600.html) · 东方财富公开基金公告索引
+- 2026-12-29 00:00 · 512100 · [南方基金管理股份有限公司旗下部分ETF增加中航证券为一级交易商的公告](https://fund.eastmoney.com/gonggao/512100,AN202612281833228549.html) · 东方财富公开基金公告索引
+- 2026-11-30 00:00 · 512100 · [南方中证1000交易型开放式指数证券投资基金基金产品资料概要(更新)](https://fund.eastmoney.com/gonggao/512100,AN202611291832158440.html) · 东方财富公开基金公告索引
+- 2026-11-30 00:00 · 512100 · [南方中证1000交易型开放式指数证券投资基金招募说明书(更新)](https://fund.eastmoney.com/gonggao/512100,AN202611291832158332.html) · 东方财富公开基金公告索引
+- 2026-11-27 00:00 · 512100 · [南方基金管理股份有限公司关于旗下基金投资关联方承销证券的关联交易公告](https://fund.eastmoney.com/gonggao/512100,AN202611261832075202.html) · 东方财富公开基金公告索引
+- 2026-11-26 00:00 · 512100 · [关于南方基金管理股份有限公司系统升级的提示性公告](https://fund.eastmoney.com/gonggao/512100,AN202611261832049428.html) · 东方财富公开基金公告索引
+- 2026-11-11 00:00 · 512100 · [南方基金管理股份有限公司关于终止深圳富济基金销售有限公司办理本公司旗下基金销售业务的公告](https://fund.eastmoney.com/gonggao/512100,AN202611111831605448.html) · 东方财富公开基金公告索引
+- 2026-11-06 00:00 · 512100 · [关于南方基金管理股份有限公司旗下基金调整停牌股票估值方法的提示性公告](https://fund.eastmoney.com/gonggao/512100,AN202611061831475929.html) · 东方财富公开基金公告索引
+- 2026-10-29 00:00 · 512100 · [南方基金管理股份有限公司关于旗下基金投资关联方承销可转换公司债券的关联交易公告](https://fund.eastmoney.com/gonggao/512100,AN202610281831127028.html) · 东方财富公开基金公告索引
+- 2026-12-31 00:00 · 588000 · [华夏基金管理有限公司关于终止青岛意才基金销售有限公司办理本公司旗下基金销售业务的公告](https://fund.eastmoney.com/gonggao/588000,AN202612311833420824.html) · 东方财富公开基金公告索引
+- 2026-12-31 00:00 · 588000 · [华夏上证科创板50成份交易型开放式指数证券投资基金基金产品资料概要更新](https://fund.eastmoney.com/gonggao/588000,AN202612301833398147.html) · 东方财富公开基金公告索引
+- 2026-12-30 00:00 · 588000 · [华夏基金管理有限公司2027年元旦服务提示](https://fund.eastmoney.com/gonggao/588000,AN202612311833519562.html) · 东方财富公开基金公告索引
+- 2026-12-29 00:00 · 588000 · [华夏上证科创板50成份交易型开放式指数证券投资基金基金合同](https://fund.eastmoney.com/gonggao/588000,AN202612281833244326.html) · 东方财富公开基金公告索引
+- 2026-12-29 00:00 · 588000 · [华夏上证科创板50成份交易型开放式指数证券投资基金招募说明书(更新)](https://fund.eastmoney.com/gonggao/588000,AN202612281833243961.html) · 东方财富公开基金公告索引
+- 2026-12-21 00:00 · 588000 · [关于中国银河证券股份有限公司终止为华夏上证科创板50成份交易型开放式指数证券投资基金提供主做市服务的公告](https://fund.eastmoney.com/gonggao/588000,AN202612211832950972.html) · 东方财富公开基金公告索引
+- 2026-12-17 00:00 · 588000 · [华夏基金管理有限公司公告(2026/12/17)](https://fund.eastmoney.com/gonggao/588000,AN202612161832794449.html) · 东方财富公开基金公告索引
+- 2026-12-09 00:00 · 588000 · [华夏基金管理有限公司关于旗下基金投资非公开发行股票的公告](https://fund.eastmoney.com/gonggao/588000,AN202612081832489790.html) · 东方财富公开基金公告索引
+- 2026-12-04 00:00 · 588000 · [华夏基金管理有限公司关于暂停部分电子交易的服务提示](https://fund.eastmoney.com/gonggao/588000,AN202612071832436481.html) · 东方财富公开基金公告索引
+- 2026-12-03 00:00 · 588000 · [华夏基金管理有限公司关于旗下证券投资基金估值调整情况的公告](https://fund.eastmoney.com/gonggao/588000,AN202612031832319215.html) · 东方财富公开基金公告索引
+- 2026-11-27 00:00 · 588000 · [华夏基金管理有限公司关于暂停部分电子交易的服务提示](https://fund.eastmoney.com/gonggao/588000,AN202611281832145305.html) · 东方财富公开基金公告索引
+- 2026-11-21 00:00 · 588000 · [华夏基金管理有限公司关于旗下证券投资基金估值调整情况的公告](https://fund.eastmoney.com/gonggao/588000,AN202611211831914967.html) · 东方财富公开基金公告索引
+- 2027-01-01 00:00 · 512880 · [国泰中证全指证券公司交易型开放式指数证券投资基金基金产品资料概要更新](https://fund.eastmoney.com/gonggao/512880,AN202612311833523252.html) · 东方财富公开基金公告索引
+- 2027-01-01 00:00 · 512880 · [国泰中证全指证券公司交易型开放式指数证券投资基金更新招募说明书(2027年第一号)](https://fund.eastmoney.com/gonggao/512880,AN202612311833523211.html) · 东方财富公开基金公告索引
+- 2026-12-31 00:00 · 512880 · [国泰基金管理有限公司关于旗下部分基金修订基金合同等法律文件的公告](https://fund.eastmoney.com/gonggao/512880,AN202612301833395632.html) · 东方财富公开基金公告索引
+- 2026-12-30 00:00 · 512880 · [国泰中证全指证券公司交易型开放式指数证券投资基金托管协议](https://fund.eastmoney.com/gonggao/512880,AN202612311833412399.html) · 东方财富公开基金公告索引
+- 2026-12-30 00:00 · 512880 · [国泰中证全指证券公司交易型开放式指数证券投资基金基金合同](https://fund.eastmoney.com/gonggao/512880,AN202612311833412398.html) · 东方财富公开基金公告索引
+- 2026-12-22 00:00 · 512880 · [关于国泰海通证券股份有限公司为国泰中证全指证券公司交易型开放式指数证券投资基金提供主做市服务的公告](https://fund.eastmoney.com/gonggao/512880,AN202612221832991761.html) · 东方财富公开基金公告索引
+- 2026-12-21 00:00 · 512880 · [关于国信证券股份有限公司为国泰中证全指证券公司交易型开放式指数证券投资基金提供主做市服务的公告](https://fund.eastmoney.com/gonggao/512880,AN202612211832950864.html) · 东方财富公开基金公告索引
+- 2026-12-17 00:00 · 512880 · [国泰基金管理有限公司关于网络升级维护的通知](https://fund.eastmoney.com/gonggao/512880,AN202612171832827288.html) · 东方财富公开基金公告索引
+- 2026-12-10 00:00 · 512880 · [关于光大证券股份有限公司为国泰中证全指证券公司交易型开放式指数证券投资基金提供主做市服务的公告](https://fund.eastmoney.com/gonggao/512880,AN202612101832582377.html) · 东方财富公开基金公告索引
+- 2026-12-03 00:00 · 512880 · [国泰基金管理有限公司关于直销系统升级暂停网上交易系统服务的通知](https://fund.eastmoney.com/gonggao/512880,AN202612031832339850.html) · 东方财富公开基金公告索引
+- 2026-12-03 00:00 · 512880 · [国泰基金管理有限公司调整旗下股票估值方法的公告](https://fund.eastmoney.com/gonggao/512880,AN202612031832322707.html) · 东方财富公开基金公告索引
+- 2026-11-27 00:00 · 512880 · [国泰基金管理有限公司关于网络升级维护的通知](https://fund.eastmoney.com/gonggao/512880,AN202611271832107430.html) · 东方财富公开基金公告索引
 - 2026-12-30 00:00 · 512480 · [国联安基金管理有限公司关于调整旗下部分开放式证券投资基金转换业务补差费用计算方法的公告](https://fund.eastmoney.com/gonggao/512480,AN202612301833336281.html) · 东方财富公开基金公告索引
 - 2026-12-21 00:00 · 512480 · [关于国信证券股份有限公司为国联安中证全指半导体产品与设备交易型开放式指数证券投资基金提供主做市服务的公告](https://fund.eastmoney.com/gonggao/512480,AN202612211832950828.html) · 东方财富公开基金公告索引
 - 2026-10-27 00:00 · 512480 · [国联安基金管理有限公司旗下全部基金2026年第3季度报告提示性公告](https://fund.eastmoney.com/gonggao/512480,AN202610271831028450.html) · 东方财富公开基金公告索引
@@ -205,35 +229,75 @@
 - 2026-08-04 00:00 · 512480 · [关于中信建投证券股份有限公司为国联安中证全指半导体产品与设备交易型开放式指数证券投资基金提供主做市服务的公告](https://fund.eastmoney.com/gonggao/512480,AN202608041827624244.html) · 东方财富公开基金公告索引
 - 2026-07-24 00:00 · 512480 · [国联安基金管理有限公司关于旗下部分基金参与北京证券交易所股票投资及相关风险揭示的公告](https://fund.eastmoney.com/gonggao/512480,AN202607241827302793.html) · 东方财富公开基金公告索引
 - 2026-07-21 00:00 · 512480 · [国联安中证全指半导体产品与设备交易型开放式指数证券投资基金2026年第2季度报告](https://fund.eastmoney.com/gonggao/512480,AN202607201827153442.html) · 东方财富公开基金公告索引
-- 2026-12-31 22:53 · 516160 · [Your S&P 500 Index Fund Doesn't Own SpaceX or Anthropic. Here's My Estimate of the Cost So Far on Every $10,000.](https://finance.yahoo.com/markets/stocks/articles/p-500-index-fund-doesnt-225301108.html) · Motley Fool
-- 2026-12-31 20:15 · 516160 · [Roth Conversions: Your Tax Bracket Is Only A Start](https://finance.yahoo.com/markets/options/articles/roth-conversions-tax-bracket-only-201506739.html) · Trefis
-- 2026-12-31 20:10 · 516160 · [AI Boom Or Bust? Plan $1 Million For Both](https://finance.yahoo.com/markets/stocks/articles/ai-boom-bust-plan-1-201024534.html) · Trefis
-- 2026-12-31 20:05 · 516160 · [Growth May Slow. Is Your S&P 500 Fund Safe?](https://finance.yahoo.com/markets/stocks/articles/growth-may-slow-p-500-200512682.html) · Trefis
-- 2026-12-31 20:00 · 516160 · [How the Mag 7 became the Lag 7 in 2026](https://finance.yahoo.com/markets/stocks/articles/mag-7-became-lag-7-200052088.html) · Investing.com
-- 2026-12-31 20:00 · 516160 · [$20 Of 'Home Alone' Era Groceries Costs $48 Now](https://finance.yahoo.com/economy/articles/20-home-alone-era-groceries-200007211.html) · Trefis
-- 2026-12-31 19:26 · 516160 · [JetBlue and Frontier plunge over 11% as oil’s surge hits airline and cruise stocks](https://finance.yahoo.com/markets/stocks/articles/jetblue-frontier-plunge-over-11-192605435.html) · Investing.com
-- 2026-12-31 19:06 · 516160 · [Trump Signs 15-Year U.S. Ban on Chinese Cars, yet BYD and NIO Stocks Show Little Stress](https://finance.yahoo.com/markets/stocks/articles/trump-signs-15-u-ban-190649589.html) · TipRanks
-- 2026-12-31 22:53 · 512010 · [Your S&P 500 Index Fund Doesn't Own SpaceX or Anthropic. Here's My Estimate of the Cost So Far on Every $10,000.](https://finance.yahoo.com/markets/stocks/articles/p-500-index-fund-doesnt-225301108.html) · Motley Fool
-- 2026-12-31 20:15 · 512010 · [Roth Conversions: Your Tax Bracket Is Only A Start](https://finance.yahoo.com/markets/options/articles/roth-conversions-tax-bracket-only-201506739.html) · Trefis
-- 2026-12-31 20:10 · 512010 · [AI Boom Or Bust? Plan $1 Million For Both](https://finance.yahoo.com/markets/stocks/articles/ai-boom-bust-plan-1-201024534.html) · Trefis
-- 2026-12-31 20:05 · 512010 · [Growth May Slow. Is Your S&P 500 Fund Safe?](https://finance.yahoo.com/markets/stocks/articles/growth-may-slow-p-500-200512682.html) · Trefis
-- 2026-12-31 20:00 · 512010 · [How the Mag 7 became the Lag 7 in 2026](https://finance.yahoo.com/markets/stocks/articles/mag-7-became-lag-7-200052088.html) · Investing.com
-- 2026-12-31 20:00 · 512010 · [$20 Of 'Home Alone' Era Groceries Costs $48 Now](https://finance.yahoo.com/economy/articles/20-home-alone-era-groceries-200007211.html) · Trefis
-- 2026-12-31 19:26 · 512010 · [JetBlue and Frontier plunge over 11% as oil’s surge hits airline and cruise stocks](https://finance.yahoo.com/markets/stocks/articles/jetblue-frontier-plunge-over-11-192605435.html) · Investing.com
-- 2026-12-31 19:06 · 512010 · [Trump Signs 15-Year U.S. Ban on Chinese Cars, yet BYD and NIO Stocks Show Little Stress](https://finance.yahoo.com/markets/stocks/articles/trump-signs-15-u-ban-190649589.html) · TipRanks
-- 2026-12-31 22:53 · 512660 · [Your S&P 500 Index Fund Doesn't Own SpaceX or Anthropic. Here's My Estimate of the Cost So Far on Every $10,000.](https://finance.yahoo.com/markets/stocks/articles/p-500-index-fund-doesnt-225301108.html) · Motley Fool
-- 2026-12-31 20:15 · 512660 · [Roth Conversions: Your Tax Bracket Is Only A Start](https://finance.yahoo.com/markets/options/articles/roth-conversions-tax-bracket-only-201506739.html) · Trefis
-- 2026-12-31 20:10 · 512660 · [AI Boom Or Bust? Plan $1 Million For Both](https://finance.yahoo.com/markets/stocks/articles/ai-boom-bust-plan-1-201024534.html) · Trefis
-- 2026-12-31 20:05 · 512660 · [Growth May Slow. Is Your S&P 500 Fund Safe?](https://finance.yahoo.com/markets/stocks/articles/growth-may-slow-p-500-200512682.html) · Trefis
-- 2026-12-31 20:00 · 512660 · [How the Mag 7 became the Lag 7 in 2026](https://finance.yahoo.com/markets/stocks/articles/mag-7-became-lag-7-200052088.html) · Investing.com
-- 2026-12-31 20:00 · 512660 · [$20 Of 'Home Alone' Era Groceries Costs $48 Now](https://finance.yahoo.com/economy/articles/20-home-alone-era-groceries-200007211.html) · Trefis
-- 2026-12-31 19:26 · 512660 · [JetBlue and Frontier plunge over 11% as oil’s surge hits airline and cruise stocks](https://finance.yahoo.com/markets/stocks/articles/jetblue-frontier-plunge-over-11-192605435.html) · Investing.com
-- 2026-12-31 19:06 · 512660 · [Trump Signs 15-Year U.S. Ban on Chinese Cars, yet BYD and NIO Stocks Show Little Stress](https://finance.yahoo.com/markets/stocks/articles/trump-signs-15-u-ban-190649589.html) · TipRanks
-- 2026-12-31 22:53 · 515790 · [Your S&P 500 Index Fund Doesn't Own SpaceX or Anthropic. Here's My Estimate of the Cost So Far on Every $10,000.](https://finance.yahoo.com/markets/stocks/articles/p-500-index-fund-doesnt-225301108.html) · Motley Fool
-- 2026-12-31 20:15 · 515790 · [Roth Conversions: Your Tax Bracket Is Only A Start](https://finance.yahoo.com/markets/options/articles/roth-conversions-tax-bracket-only-201506739.html) · Trefis
-- 2026-12-31 20:10 · 515790 · [AI Boom Or Bust? Plan $1 Million For Both](https://finance.yahoo.com/markets/stocks/articles/ai-boom-bust-plan-1-201024534.html) · Trefis
-- 2026-12-31 20:05 · 515790 · [Growth May Slow. Is Your S&P 500 Fund Safe?](https://finance.yahoo.com/markets/stocks/articles/growth-may-slow-p-500-200512682.html) · Trefis
-- 2026-12-31 20:00 · 515790 · [How the Mag 7 became the Lag 7 in 2026](https://finance.yahoo.com/markets/stocks/articles/mag-7-became-lag-7-200052088.html) · Investing.com
-- 2026-12-31 20:00 · 515790 · [$20 Of 'Home Alone' Era Groceries Costs $48 Now](https://finance.yahoo.com/economy/articles/20-home-alone-era-groceries-200007211.html) · Trefis
-- 2026-12-31 19:26 · 515790 · [JetBlue and Frontier plunge over 11% as oil’s surge hits airline and cruise stocks](https://finance.yahoo.com/markets/stocks/articles/jetblue-frontier-plunge-over-11-192605435.html) · Investing.com
-- 2026-12-31 19:06 · 515790 · [Trump Signs 15-Year U.S. Ban on Chinese Cars, yet BYD and NIO Stocks Show Little Stress](https://finance.yahoo.com/markets/stocks/articles/trump-signs-15-u-ban-190649589.html) · TipRanks
+- 2026-12-29 00:00 · 516160 · [南方中证新能源交易型开放式指数证券投资基金招募说明书(2026年12月更新)](https://fund.eastmoney.com/gonggao/516160,AN202612281833234736.html) · 东方财富公开基金公告索引
+- 2026-12-29 00:00 · 516160 · [南方中证新能源交易型开放式指数证券投资基金基金产品资料概要(2026年12月更新)](https://fund.eastmoney.com/gonggao/516160,AN202612281833234732.html) · 东方财富公开基金公告索引
+- 2026-12-29 00:00 · 516160 · [南方中证新能源交易型开放式指数证券投资基金基金合同](https://fund.eastmoney.com/gonggao/516160,AN202612281833234713.html) · 东方财富公开基金公告索引
+- 2026-12-29 00:00 · 516160 · [南方基金管理股份有限公司关于旗下部分基金调整销售费用、规范业绩比较基准表述并修订基金合同等法律文件的公告](https://fund.eastmoney.com/gonggao/516160,AN202612281833233600.html) · 东方财富公开基金公告索引
+- 2026-11-30 00:00 · 516160 · [南方中证新能源交易型开放式指数证券投资基金招募说明书(更新)](https://fund.eastmoney.com/gonggao/516160,AN202611291832158683.html) · 东方财富公开基金公告索引
+- 2026-11-30 00:00 · 516160 · [南方中证新能源交易型开放式指数证券投资基金基金产品资料概要(更新)](https://fund.eastmoney.com/gonggao/516160,AN202611291832158425.html) · 东方财富公开基金公告索引
+- 2026-11-27 00:00 · 516160 · [南方基金管理股份有限公司关于旗下基金投资关联方承销证券的关联交易公告](https://fund.eastmoney.com/gonggao/516160,AN202611261832075202.html) · 东方财富公开基金公告索引
+- 2026-11-26 00:00 · 516160 · [关于南方基金管理股份有限公司系统升级的提示性公告](https://fund.eastmoney.com/gonggao/516160,AN202611261832049428.html) · 东方财富公开基金公告索引
+- 2026-11-11 00:00 · 516160 · [南方基金管理股份有限公司关于终止深圳富济基金销售有限公司办理本公司旗下基金销售业务的公告](https://fund.eastmoney.com/gonggao/516160,AN202611111831605448.html) · 东方财富公开基金公告索引
+- 2026-11-06 00:00 · 516160 · [关于南方基金管理股份有限公司旗下基金调整停牌股票估值方法的提示性公告](https://fund.eastmoney.com/gonggao/516160,AN202611061831475929.html) · 东方财富公开基金公告索引
+- 2026-10-27 00:00 · 516160 · [南方中证新能源交易型开放式指数证券投资基金2026年第3季度报告](https://fund.eastmoney.com/gonggao/516160,AN202610261830945514.html) · 东方财富公开基金公告索引
+- 2026-10-12 00:00 · 516160 · [南方基金管理股份有限公司关于设立西安分公司的公告](https://fund.eastmoney.com/gonggao/516160,AN202610121830367405.html) · 东方财富公开基金公告索引
+- 2026-12-31 00:00 · 515050 · [华夏基金管理有限公司关于终止青岛意才基金销售有限公司办理本公司旗下基金销售业务的公告](https://fund.eastmoney.com/gonggao/515050,AN202612311833420824.html) · 东方财富公开基金公告索引
+- 2026-12-31 00:00 · 515050 · [华夏中证5G通信主题交易型开放式指数证券投资基金基金产品资料概要更新](https://fund.eastmoney.com/gonggao/515050,AN202612301833397211.html) · 东方财富公开基金公告索引
+- 2026-12-30 00:00 · 515050 · [华夏基金管理有限公司2027年元旦服务提示](https://fund.eastmoney.com/gonggao/515050,AN202612311833519562.html) · 东方财富公开基金公告索引
+- 2026-12-29 00:00 · 515050 · [华夏中证5G通信主题交易型开放式指数证券投资基金招募说明书(更新)](https://fund.eastmoney.com/gonggao/515050,AN202612291833244881.html) · 东方财富公开基金公告索引
+- 2026-12-29 00:00 · 515050 · [华夏中证5G通信主题交易型开放式指数证券投资基金基金合同](https://fund.eastmoney.com/gonggao/515050,AN202612281833243443.html) · 东方财富公开基金公告索引
+- 2026-12-26 00:00 · 515050 · [华夏基金管理有限公司关于旗下基金投资关联方承销证券的公告](https://fund.eastmoney.com/gonggao/515050,AN202612251833147771.html) · 东方财富公开基金公告索引
+- 2026-12-17 00:00 · 515050 · [华夏基金管理有限公司公告(2026/12/17)](https://fund.eastmoney.com/gonggao/515050,AN202612161832794449.html) · 东方财富公开基金公告索引
+- 2026-12-04 00:00 · 515050 · [华夏基金管理有限公司关于暂停部分电子交易的服务提示](https://fund.eastmoney.com/gonggao/515050,AN202612071832436481.html) · 东方财富公开基金公告索引
+- 2026-12-03 00:00 · 515050 · [华夏基金管理有限公司关于旗下证券投资基金估值调整情况的公告](https://fund.eastmoney.com/gonggao/515050,AN202612031832319215.html) · 东方财富公开基金公告索引
+- 2026-11-27 00:00 · 515050 · [华夏基金管理有限公司关于暂停部分电子交易的服务提示](https://fund.eastmoney.com/gonggao/515050,AN202611281832145305.html) · 东方财富公开基金公告索引
+- 2026-11-21 00:00 · 515050 · [华夏基金管理有限公司关于旗下证券投资基金估值调整情况的公告](https://fund.eastmoney.com/gonggao/515050,AN202611211831914967.html) · 东方财富公开基金公告索引
+- 2026-11-20 00:00 · 515050 · [关于暂停部分电子交易的服务提示](https://fund.eastmoney.com/gonggao/515050,AN202611211831923651.html) · 东方财富公开基金公告索引
+- 2026-12-31 00:00 · 512010 · [易方达沪深300医药卫生交易型开放式指数证券投资基金基金产品资料概要更新](https://fund.eastmoney.com/gonggao/512010,AN202612301833404731.html) · 东方财富公开基金公告索引
+- 2026-12-29 00:00 · 512010 · [易方达基金管理有限公司关于网上交易平台系统维护的通知](https://fund.eastmoney.com/gonggao/512010,AN202612291833304296.html) · 东方财富公开基金公告索引
+- 2026-12-29 00:00 · 512010 · [易方达沪深300医药卫生交易型开放式指数证券投资基金更新的招募说明书](https://fund.eastmoney.com/gonggao/512010,AN202612281833235639.html) · 东方财富公开基金公告索引
+- 2026-12-29 00:00 · 512010 · [易方达基金管理有限公司关于旗下ETF场外份额暂停申购业务的公告](https://fund.eastmoney.com/gonggao/512010,AN202612281833230923.html) · 东方财富公开基金公告索引
+- 2026-12-29 00:00 · 512010 · [易方达沪深300医药卫生交易型开放式指数证券投资基金托管协议](https://fund.eastmoney.com/gonggao/512010,AN202612281833228681.html) · 东方财富公开基金公告索引
+- 2026-12-29 00:00 · 512010 · [易方达基金管理有限公司及易方达财富管理基金销售(广州)有限公司关于零售直销业务迁移的联合公告](https://fund.eastmoney.com/gonggao/512010,AN202612281833228659.html) · 东方财富公开基金公告索引
+- 2026-12-29 00:00 · 512010 · [易方达沪深300医药卫生交易型开放式指数证券投资基金基金合同](https://fund.eastmoney.com/gonggao/512010,AN202612281833228511.html) · 东方财富公开基金公告索引
+- 2026-12-29 00:00 · 512010 · [易方达基金管理有限公司关于旗下部分基金调整费率、增设T类基金份额等事宜并修订基金合同、托管协议的公告](https://fund.eastmoney.com/gonggao/512010,AN202612281833225396.html) · 东方财富公开基金公告索引
+- 2026-12-24 00:00 · 512010 · [易方达基金管理有限公司关于网上交易平台系统维护的通知](https://fund.eastmoney.com/gonggao/512010,AN202612251833137912.html) · 东方财富公开基金公告索引
+- 2026-12-24 00:00 · 512010 · [易方达沪深300医药卫生交易型开放式指数证券投资基金更新的招募说明书](https://fund.eastmoney.com/gonggao/512010,AN202612231833051238.html) · 东方财富公开基金公告索引
+- 2026-12-24 00:00 · 512010 · [易方达沪深300医药卫生交易型开放式指数证券投资基金调整最小申购、赎回单位的公告](https://fund.eastmoney.com/gonggao/512010,AN202612231833032435.html) · 东方财富公开基金公告索引
+- 2026-12-23 00:00 · 512010 · [易方达基金管理有限公司、易方达财富管理基金销售(广州)有限公司关于提醒投资者及时提供或更新身份信息资料的公告1](https://fund.eastmoney.com/gonggao/512010,AN202612221832994466.html) · 东方财富公开基金公告索引
+- 2026-12-26 00:00 · 159919 · [嘉实沪深300交易型开放式指数证券投资基金更新招募说明书(2026年12月26日更新)](https://fund.eastmoney.com/gonggao/159919,AN202612251833150903.html) · 东方财富公开基金公告索引
+- 2026-12-26 00:00 · 159919 · [嘉实沪深300交易型开放式指数证券投资基金基金产品资料概要更新(2026年12月26日)](https://fund.eastmoney.com/gonggao/159919,AN202612251833150900.html) · 东方财富公开基金公告索引
+- 2026-12-26 00:00 · 159919 · [嘉实沪深300交易型开放式指数证券投资基金基金合同](https://fund.eastmoney.com/gonggao/159919,AN202612251833150898.html) · 东方财富公开基金公告索引
+- 2026-12-26 00:00 · 159919 · [嘉实沪深300交易型开放式指数证券投资基金托管协议](https://fund.eastmoney.com/gonggao/159919,AN202612251833150890.html) · 东方财富公开基金公告索引
+- 2026-12-26 00:00 · 159919 · [嘉实基金管理有限公司关于旗下部分基金调整销售费用条款、规范业绩比较基准表述并修订法律文件的公告](https://fund.eastmoney.com/gonggao/159919,AN202612251833147762.html) · 东方财富公开基金公告索引
+- 2026-12-12 00:00 · 159919 · [嘉实沪深300交易型开放式指数证券投资基金2026年第一次收益分配公告](https://fund.eastmoney.com/gonggao/159919,AN202612111832631342.html) · 东方财富公开基金公告索引
+- 2026-12-11 00:00 · 159919 · [嘉实基金管理有限公司关于终止青岛意才基金销售有限公司办理本公司旗下基金销售业务的公告](https://fund.eastmoney.com/gonggao/159919,AN202612111832598992.html) · 东方财富公开基金公告索引
+- 2026-12-03 00:00 · 159919 · [嘉实基金管理有限公司关于公司旗下部分基金估值调整情况的公告](https://fund.eastmoney.com/gonggao/159919,AN202612031832320555.html) · 东方财富公开基金公告索引
+- 2026-11-25 00:00 · 159919 · [嘉实基金管理有限公司关于调整证券投资基金主流动性服务商的公告](https://fund.eastmoney.com/gonggao/159919,AN202611241831994452.html) · 东方财富公开基金公告索引
+- 2026-10-28 00:00 · 159919 · [嘉实基金管理有限公司关于指定旗下部分证券投资基金主流动性服务商的公告](https://fund.eastmoney.com/gonggao/159919,AN202610271831038824.html) · 东方财富公开基金公告索引
+- 2026-10-27 00:00 · 159919 · [嘉实沪深300交易型开放式指数证券投资基金2026年第3季度报告](https://fund.eastmoney.com/gonggao/159919,AN202610261830928813.html) · 东方财富公开基金公告索引
+- 2026-09-03 00:00 · 159919 · [嘉实基金管理有限公司关于终止瑞银基金销售(深圳)有限公司办理本公司旗下基金销售业务的公告](https://fund.eastmoney.com/gonggao/159919,AN202609031828943973.html) · 东方财富公开基金公告索引
+- 2027-01-01 00:00 · 512660 · [国泰中证军工交易型开放式指数证券投资基金基金产品资料概要更新](https://fund.eastmoney.com/gonggao/512660,AN202612311833523304.html) · 东方财富公开基金公告索引
+- 2027-01-01 00:00 · 512660 · [国泰中证军工交易型开放式指数证券投资基金更新招募说明书(2027年第一号)](https://fund.eastmoney.com/gonggao/512660,AN202612311833523272.html) · 东方财富公开基金公告索引
+- 2026-12-31 00:00 · 512660 · [国泰中证军工交易型开放式指数证券投资基金更新招募说明书(2027年第一号)](https://fund.eastmoney.com/gonggao/512660,AN202701011833533299.html) · 东方财富公开基金公告索引
+- 2026-12-31 00:00 · 512660 · [国泰基金管理有限公司关于旗下部分基金修订基金合同等法律文件的公告](https://fund.eastmoney.com/gonggao/512660,AN202612301833395632.html) · 东方财富公开基金公告索引
+- 2026-12-30 00:00 · 512660 · [国泰中证军工交易型开放式指数证券投资基金基金合同](https://fund.eastmoney.com/gonggao/512660,AN202612311833412393.html) · 东方财富公开基金公告索引
+- 2026-12-30 00:00 · 512660 · [国泰中证军工交易型开放式指数证券投资基金托管协议](https://fund.eastmoney.com/gonggao/512660,AN202612311833412377.html) · 东方财富公开基金公告索引
+- 2026-12-29 00:00 · 512660 · [关于东方财富证券股份有限公司终止为国泰中证军工交易型开放式指数证券投资基金提供主做市服务的公告](https://fund.eastmoney.com/gonggao/512660,AN202612291833314408.html) · 东方财富公开基金公告索引
+- 2026-12-21 00:00 · 512660 · [关于国信证券股份有限公司为国泰中证军工交易型开放式指数证券投资基金提供主做市服务的公告](https://fund.eastmoney.com/gonggao/512660,AN202612211832950643.html) · 东方财富公开基金公告索引
+- 2026-12-17 00:00 · 512660 · [国泰基金管理有限公司关于网络升级维护的通知](https://fund.eastmoney.com/gonggao/512660,AN202612171832827288.html) · 东方财富公开基金公告索引
+- 2026-12-03 00:00 · 512660 · [国泰基金管理有限公司关于直销系统升级暂停网上交易系统服务的通知](https://fund.eastmoney.com/gonggao/512660,AN202612031832339850.html) · 东方财富公开基金公告索引
+- 2026-12-03 00:00 · 512660 · [国泰基金管理有限公司调整旗下股票估值方法的公告](https://fund.eastmoney.com/gonggao/512660,AN202612031832322707.html) · 东方财富公开基金公告索引
+- 2026-11-27 00:00 · 512660 · [国泰基金管理有限公司关于网络升级维护的通知](https://fund.eastmoney.com/gonggao/512660,AN202611271832107430.html) · 东方财富公开基金公告索引
+- 2027-01-01 00:00 · 515790 · [华泰柏瑞中证光伏产业交易型开放式指数证券投资基金更新的招募说明书2027年第1号(基金合同和托管协议变更)](https://fund.eastmoney.com/gonggao/515790,AN202612311833528688.html) · 东方财富公开基金公告索引
+- 2026-12-31 00:00 · 515790 · [华泰柏瑞基金管理有限公司关于变更办公地址的公告](https://fund.eastmoney.com/gonggao/515790,AN202612311833462277.html) · 东方财富公开基金公告索引
+- 2026-12-31 00:00 · 515790 · [华泰柏瑞中证光伏产业交易型开放式指数证券投资基金基金合同](https://fund.eastmoney.com/gonggao/515790,AN202612301833399109.html) · 东方财富公开基金公告索引
+- 2026-12-31 00:00 · 515790 · [华泰柏瑞中证光伏产业交易型开放式指数证券投资基金托管协议](https://fund.eastmoney.com/gonggao/515790,AN202612301833399077.html) · 东方财富公开基金公告索引
+- 2026-12-31 00:00 · 515790 · [华泰柏瑞中证光伏产业交易型开放式指数证券投资基金基金产品资料概要更新](https://fund.eastmoney.com/gonggao/515790,AN202612301833397227.html) · 东方财富公开基金公告索引
+- 2026-12-31 00:00 · 515790 · [华泰柏瑞基金管理有限公司关于旗下部分基金调整基金销售费用、调整及规范业绩比较基准表述并修订基金合同等法律文件的公告](https://fund.eastmoney.com/gonggao/515790,AN202612301833392907.html) · 东方财富公开基金公告索引
+- 2026-12-30 00:00 · 515790 · [华泰柏瑞基金管理有限公司关于元旦节放假的温馨提示](https://fund.eastmoney.com/gonggao/515790,AN202612301833383237.html) · 东方财富公开基金公告索引
+- 2026-12-29 00:00 · 515790 · [华泰柏瑞基金产品风险等级-20261229](https://fund.eastmoney.com/gonggao/515790,AN202612291833322856.html) · 东方财富公开基金公告索引
+- 2026-12-24 00:00 · 515790 · [华泰柏瑞基金关于网上直销平台业务系统维护的通知](https://fund.eastmoney.com/gonggao/515790,AN202612241833101741.html) · 东方财富公开基金公告索引
+- 2026-12-24 00:00 · 515790 · [华泰柏瑞基金产品风险等级-20261224](https://fund.eastmoney.com/gonggao/515790,AN202612241833077835.html) · 东方财富公开基金公告索引
+- 2026-12-10 00:00 · 515790 · [华泰柏瑞基金产品风险等级-20261210](https://fund.eastmoney.com/gonggao/515790,AN202612101832536698.html) · 东方财富公开基金公告索引
+- 2026-12-08 00:00 · 515790 · [华泰柏瑞基金管理有限公司关于提醒投资者防范不法分子假冒公司名义从事非法活动的公告](https://fund.eastmoney.com/gonggao/515790,AN202612081832478627.html) · 东方财富公开基金公告索引
